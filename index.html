@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz das Maravilhas do Mundo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div id="start-screen" class="start-screen">
+            <h1>Quiz das Maravilhas do Mundo</h1>
+            <p>Teste seus conhecimentos sobre as maravilhas do mundo antigo e moderno!</p>
+            <p>O quiz contém 12 perguntas. Boa sorte!</p>
+            <button class="start-btn" onclick="startQuiz()">Iniciar Quiz</button>
+        </div>
+
+        <div id="quiz-container" style="display: none;">
+            <h1>Quiz das Maravilhas do Mundo</h1>
+            <div class="score">Pontuação: <span id="score">0</span></div>
+            <div class="progress">
+                <div class="progress-bar" id="progress-bar" style="width: 0%"></div>
+            </div>
+
+            <div class="question-container">
+                <div class="question" id="question"></div>
+                <div class="options-container" id="options-container"></div>
+            </div>
+
+            <div class="feedback" id="feedback"></div>
+
+            <button class="next-btn" id="next-btn" onclick="nextQuestion()">Próxima</button>
+        </div>
+
+        <div id="end-screen" class="end-screen" style="display: none;">
+            <h1>Quiz Concluído!</h1>
+            <div class="result" id="result"></div>
+            <p>Obrigado por testar seus conhecimentos sobre as maravilhas do mundo!</p>
+            <button class="restart-btn" onclick="restartQuiz()">Jogar Novamente</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
